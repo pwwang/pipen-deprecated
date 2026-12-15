@@ -1,0 +1,12 @@
+{
+ "repo": "pipen-deprecated",
+ "suite": {
+  "rc": 0,
+  "wall_s": 0.63,
+  "tail": "..........                                                               [100%]\n============================= slowest 5 durations ==============================\n0.05s call     tests/property/test_deprecation_invariants.py::test_own_mark_warns_exactly_once_with_formatted_message\n0.04s call     tests/property/test_deprecation_invariants.py::test_first_deprecated_base_wins_in_multiple_inheritance\n0.04s call     tests/property/test_deprecation_invariants.py::test_undeprecated_hierarchies_never_warn\n0.03s call     tests/property/test_deprecation_invariants.py::test_deprecation_inherits_from_any_distance_ancestor\n0.03s call     tests/property/test_deprecation_invariants.py::test_plugin_hook_matches_direct_call\n10 passed in 0.40s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [],
+ "errors": []
+}
